@@ -1,0 +1,77 @@
+.panel-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.panel-title {
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: var(--space-1);
+    letter-spacing: 0.05em;
+    opacity: 0.6;
+}
+
+.panel-text {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.prompt-box {
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    padding: var(--space-2);
+}
+
+.prompt-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-1);
+}
+
+.prompt-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    opacity: 0.5;
+}
+
+.prompt-content {
+    font-family: monospace;
+    font-size: 12px;
+    white-space: pre-wrap;
+    word-break: break-all;
+    color: var(--color-text-primary);
+    opacity: 0.8;
+}
+
+.panel-actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.action-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-1);
+}
+
+.small-action {
+    padding: var(--space-1);
+    font-size: 12px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: var(--transition-fast);
+}
+
+.icon-btn:hover {
+    opacity: 1;
+}

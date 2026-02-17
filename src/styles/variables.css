@@ -1,0 +1,57 @@
+:root {
+  /* Modern HSL Color Palette */
+  --color-primary-hue: 250;
+  --color-primary: hsl(var(--color-primary-hue), 85%, 60%);
+  --color-primary-dark: hsl(var(--color-primary-hue), 85%, 45%);
+  --color-primary-light: hsl(var(--color-primary-hue), 85%, 95%);
+
+  --color-secondary-hue: 280;
+  --color-secondary: hsl(var(--color-secondary-hue), 80%, 65%);
+
+  --color-slate-hue: 220;
+  --color-background: hsl(var(--color-slate-hue), 33%, 98%);
+  --color-card: #ffffff;
+  --color-text-primary: hsl(var(--color-slate-hue), 50%, 10%);
+  --color-text-secondary: hsl(var(--color-slate-hue), 20%, 45%);
+
+  --color-success: hsl(142, 70%, 45%);
+  --color-warning: hsl(38, 92%, 50%);
+  --color-error: hsl(0, 84%, 60%);
+
+  --color-border: hsl(var(--color-slate-hue), 30%, 90%);
+  --color-white: #ffffff;
+
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.3);
+  --glass-blur: 12px;
+
+  /* Spacing & Sizing */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+
+  /* Typography */
+  --font-sans: "Outfit", "Inter", -apple-system, sans-serif;
+  --font-display: "Clash Display", "Outfit", sans-serif;
+
+  /* Modern Shadows */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 12px 32px rgba(79, 70, 229, 0.08);
+  --shadow-xl: 0 24px 64px rgba(79, 70, 229, 0.12);
+
+  /* Borders */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}

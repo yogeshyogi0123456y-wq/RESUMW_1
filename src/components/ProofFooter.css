@@ -1,0 +1,74 @@
+.proof-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 64px;
+    background-color: var(--color-text-primary);
+    color: var(--color-white);
+    padding: 0 var(--space-3);
+    display: flex;
+    align-items: center;
+    z-index: 100;
+}
+
+.proof-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.proof-label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    opacity: 0.6;
+}
+
+.checklist-grid {
+    display: flex;
+    gap: var(--space-3);
+}
+
+.checklist-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.icon-success {
+    color: #4ADE80;
+}
+
+.icon-pending {
+    opacity: 0.3;
+}
+
+.label-completed {
+    opacity: 0.5;
+}
+
+.proof-input-container {
+    width: 300px;
+}
+
+.proof-input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 6px 12px;
+    font-size: 13px;
+    outline: none;
+    transition: var(--transition-fast);
+}
+
+.proof-input:focus {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.4);
+}

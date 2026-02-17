@@ -1,0 +1,26 @@
+.layout-container {
+    display: flex;
+    min-height: calc(100vh - 48px - 140px);
+    /* Adjust for top bar and context header */
+    background-color: var(--color-background);
+}
+
+.primary-workspace {
+    flex: 0 0 70%;
+    padding: var(--space-3);
+    border-right: 1px solid var(--color-border);
+}
+
+.workspace-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.secondary-panel {
+    flex: 0 0 30%;
+    padding: var(--space-3);
+    background-color: var(--color-white);
+    height: calc(100vh - 48px);
+    position: sticky;
+    top: 48px;
+}
